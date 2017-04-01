@@ -1,2 +1,2 @@
 Welcome to the m.i.t.r.o.s.t.z.i.a.v.a.r.a.s wiki!
-1. https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwiVnbTi74LTAhUH7WMKHaJPCJAQjRwIBw&url=https%3A%2F%2Fmultimitros.blogspot.com%2F&psig=AFQjCNGTfn3tNosOgohiHMAblEL-jmxeUQ&ust=1491122883934472
+1. https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwiVnbTi74LTAhUH7WMKHaJPCJAQjRwIBw&url=1.https%3A%2F%2Fmultimitros.blogspot.com%2F&psig=AFQj1. * 1. ![multipurpose](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=0ahUKEwiVnbTi74LTAhUH7WMKHaJPCJAQjRwIBw&url=https%3A%2F%2Fmultimitros.blogspot.com%2F&psig=AFQjCNGTfn3tNosOgohiHMAblEL-jmxeUQ&ust=1491122883934472)CNGTfn3tNosOgohiHMAblEL-jmxeUQ&ust=1491122883934472
